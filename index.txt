@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuestionario: Tema 6 - Desarrollo Económico</title>
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Contenedor principal del cuestionario */
+        .quiz-container {
+            max-width: 800px;
+            margin: 20px auto;
+            background: #ffffff;
+            padding: 25px 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        h1 {
+            color: #005a9c; /* Un azul académico */
+            text-align: center;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 15px;
+        }
+
+        /* Bloque de cada pregunta */
+        .question-block {
+            margin-bottom: 30px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+
+        .question-block:last-child {
+            border-bottom: none;
+        }
+
+        h2 {
+            color: #333;
+            font-size: 1.25em;
+            margin-bottom: 15px;
+        }
+
+        /* Estilo de las opciones */
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .options label {
+            display: block;
+            padding: 10px 15px;
+            background-color: #fdfdfd;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .options label:hover {
+            background-color: #f9f9f9;
+            border-color: #c0c0c0;
+        }
+
+        .options input[type="radio"] {
+            margin-right: 10px;
+        }
+
+        /* Estilos para el "Botón" sin JS */
+        
+        /* Ocultamos el checkbox real */
+        .toggle-input {
+            display: none;
+        }
+
+        /* Estilo para el label que parece un botón */
+        .toggle-label {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 0.9em;
+            margin-top: 15px;
+            transition: background-color 0.3s;
+            display: inline-block; /* Importante para que el padding funcione */
+        }
+
+        .toggle-label:hover {
+            background-color: #0056b3;
+        }
+
+        /* Contenedor de la respuesta (oculto por defecto) */
+        .answer {
+            display: none; /* Oculto por defecto */
+            background: #e6f7ff;
+            border: 1px solid #b3e0ff;
+            padding: 12px;
+            margin-top: 15px;
+            border-radius: 4px;
+            color: #00568a;
+            font-weight: bold;
+        }
+
+        /* Magia: Cuando el checkbox está marcado, muestra el div .answer que le sigue */
+        .toggle-input:checked + .toggle-label + .answer {
+            display: block;
+        }
+
+        /* Opcional: Cambia el color del "botón" cuando está activo */
+        .toggle-input:checked + .toggle-label {
+            background-color: #5a6268;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="quiz-container">
+        <h1>Cuestionario: Tema 6 - Desarrollo Económico</h1>
+
+        <!-- Pregunta 1 -->
+        <div class="question-block">
+            <h2>Pregunta 1: ¿Qué tipo de desigualdad compara los niveles de renta per cápita entre diferentes países?</h2>
+            <div class="options">
+                <label><input type="radio" name="q1" value="a"> a) Desigualdad internacional</label>
+                <label><input type="radio" name="q1" value="b"> b) Desigualdad intranacional</label>
+                <label><input type="radio" name="q1" value="c"> c) Desigualdad absoluta</label>
+                <label><input type="radio" name="q1" value="d"> d) Desigualdad de Gini</label>
+            </div>
+            <!-- Elementos para mostrar/ocultar respuesta -->
+            <input type="checkbox" id="q1-toggle" class="toggle-input">
+            <label for="q1-toggle" class="toggle-label">Mostrar / Ocultar Respuesta</label>
+            <div class="answer">Respuesta: a) Desigualdad internacional</div>
+        </div>
+
+        <!-- Pregunta 2 -->
+        <div class="question-block">
+            <h2>Pregunta 2: Según el ejemplo de Luxemburgo y Nicaragua, si ambos países crecen al 2% anual durante 25 años, ¿qué ocurre con las brechas de desigualdad?</h2>
+            <div class="options">
+                <label><input type="radio" name="q2" value="a"> a) La brecha absoluta disminuye y la relativa aumenta</label>
+                <label><input type="radio" name="q2" value="b"> b) La brecha absoluta se amplía y la relativa se mantiene constante</label>
+                <label><input type="radio" name="q2" value="c"> c) Ambas brechas disminuyen</label>
+                <label><input type="radio" name="q2" value="d"> d) Ambas brechas aumentan</label>
+            </div>
+            <input type="checkbox" id="q2-toggle" class="toggle-input">
+            <label for="q2-toggle" class="toggle-label">Mostrar / Ocultar Respuesta</label>
+            <div class="answer">Respuesta: b) La brecha absoluta se amplía y la relativa se mantiene constante</div>
+        </div>
+
+        <!-- Pregunta 3 -->
+        <div class="question-block">
+            <h2>Pregunta 3: ¿Cuáles son los tres componentes principales del Índice de Desarrollo Humano (IDH)?</h2>
+            <div class="options">
+                <label><input type="radio" name="q3" value="a"> a) PIB, Tasa de empleo y Exportaciones</label>
+                <label><input type="radio" name="q3" value="b"> b) Coeficiente de Gini, Inversión extranjera y Ahorro interno</label>
+                <label><input type="radio" name="q3" value="c"> c) Longevidad (esperanza de vida), Acceso al conocimiento (educación) y Nivel de vida (INB per cápita)</label>
+                <label><input type="radio" name="q3" value="d"> d) Libertad política, Derechos humanos y Creatividad</label>
+            </div>
+            <input type="checkbox" id="q3-toggle" class="toggle-input">
+            <label for="q3-toggle" class="toggle-label">Mostrar / Ocultar Respuesta</label>
+            <div class="answer">Respuesta: c) Longevidad (esperanza de vida), Acceso al conocimiento (educación) y Nivel de vida (INB per cápita)</div>
+        </div>
+
+        <!-- Pregunta 4 -->
+        <div class="question-block">
+            <h2>Pregunta 4: ¿Qué economista es conocido por desarrollar el concepto de Desarrollo Humano centrado en las oportunidades?</h2>
+            <div class="options">
+                <label><input type="radio" name="q4" value="a"> a) Amartya Sen</label>
+                <label><input type="radio" name="q4" value="b"> b) Adam Smith</label>
+                <label><input type="radio" nameH="q4" value="c"> c) John M. Keynes</label>
+                <label><input type="radio" name="q4" value="d"> d) Milton Friedman</label>
+            </div>
+            <input type="checkbox" id="q4-toggle" class="toggle-input">
+            <label for="q4-toggle" class="toggle-label">Mostrar / Ocultar Respuesta</label>
+            <div class="answer">Respuesta: a) Amartya Sen</div>
+        </div>
+
+        <!-- Pregunta 5 -->
+        <div class="question-block">
+            <h2>Pregunta 5: ¿Cuál de las siguientes NO es una característica habitual del "perfil económico" del subdesarrollo?</h2>
+            <div class="options">
+                <label><input type="radio" name="q5" value="a"> a) Especialización productiva en el sector primario</label>
+                <label><input type="radio" name="q5" value="b"> b) Fuerte ahorro interno e inversión</label>
+                <label><input type="radio" name="q5" value="c"> c) Escasez de ahorro interno</label>
+                <label><input type="radio" name="q5" value="d"> d) Alta dependencia financiera del exterior (AOD, IED, Remesas)</label>
+            </div>
+            <input type="checkbox" id="q5-toggle" class="toggle-input">
+            <label for="q5-toggle" class="toggle-label">Mostrar / Ocultar Respuesta</label>
+            <div class="answer">Respuesta: b) Fuerte ahorro interno e inversión</div>
+        </div>
+
+        <!-- Pregunta 6 -->
+        <div class="question-block">
+            <h2>Pregunta 6: El concepto de "Círculos Viciosos del Subdesarrollo" se refiere a que...</h2>
+            <div class="options">
+                <label><input type="radio" name="q6" value="a"> a) Los factores externos siempre impiden el desarrollo.</label>
+                <label><input type="radio" name="q6" value="b"> b) Las debilidades en los perfiles económico, social e institucional se refuerzan mutuamente.</label>
+                <label><input type="radio" name="q6" value="c"> c) La ayuda al desarrollo siempre genera más deuda.</label>
+                <label><input type="radio" name="q6" value="d"> d) El crecimiento económico nunca reduce la pobreza.</label>
+            </div>
+            <input type="checkbox" id="q6-toggle" class="toggle-input">
+            <label for="q6-toggle" class="toggle-label">Mostrar / Ocultar Respuesta</label>
+            <div class="answer">Respuesta: b) Las debilidades en los perfiles económico, social e institucional se refuerzan mutuamente.</div>
+        </div>
+
+        <!-- Pregunta 7 -->
+        <div class="question-block">
+            <h2>Pregunta 7: En la financiación del desarrollo, ¿qué significa "AOD"?</h2>
+            <div class="options">
+                <label><input type="radio" name="q7" value="a"> a) Acuerdo de Oportunidades Digitales</label>
+                <label><input type="radio" name="q7" value="b"> b) Ayuda Oficial al Desarrollo</label>
+                <label><input type="radio" name="q7" value="c"> c) Ahorro Obligatorio para el Desarrollo</label>
+                <label><input type="radio" name="q7" value="d"> d) Agencia de Obras y Donaciones</label>
+            </div>
+            <input type="checkbox" id="q7-toggle" class="toggle-input">
+            <label for="q7-toggle" class="toggle-label">Mostrar / Ocultar Respuesta</label>
+            <div class="answer">Respuesta: b) Ayuda Oficial al Desarrollo</div>
+        </div>
+
+        <!-- Pregunta 8 -->
+        <div class="question-block">
+            <h2>Pregunta 8: ¿Qué se entiende por "ayuda ligada" (Tied aid)?</h2>
+            <div class="options">
+                <label><input type="radio" name="q8" value="a"> a) Ayuda que solo se puede usar para comprar alimentos.</label>
+                <label><input type="radio" name="q8" value="b"> b) Ayuda destinada exclusivamente a ONGs.</label>
+                <label><input type="radio" name="q8" value="c"> c) Ayuda que restringe las compras o licitaciones a empresas del país donante.</label>
+                <label><input type="radio" name="q8" value="d"> d) Ayuda que se entrega en un único pago.</label>
+            </div>
+            <input type="checkbox" id="q8-toggle" class="toggle-input">
+            <label for="q8-toggle" class="toggle-label">Mostrar / Ocultar Respuesta</label>
+            <div class="answer">Respuesta: c) Ayuda que restringe las compras o licitaciones a empresas del país donante.</div>
+        </div>
+
+        <!-- Pregunta 9 -->
+        <div class="question-block">
+            <h2>Pregunta 9: ¿Qué institución, creada en 1944, fue el origen del Grupo Banco Mundial?</h2>
+            <div class="options">
+                <label><input type="radio" name="q9" value="a"> a) La Asociación Internacional de Fomento (AIF)</label>
+                <label><input type="radio" name="q9" value="b"> b) El Fondo Monetario Internacional (FMI)</label>
+                <label><input type="radio" name="q9" value="c"> c) La Corporación Financiera Internacional (CFI)</label>
+                <label><input type="radio" name="q9" value="d"> d) El Banco Internacional de Reconstrucción y Fomento (BIRF)</label>
+            </div>
+            <input type="checkbox" id="q9-toggle" class="toggle-input">
+            <label for="q9-toggle" class="toggle-label">Mostrar / Ocultar Respuesta</label>
+            <div class="answer">Respuesta: d) El Banco Internacional de Reconstrucción y Fomento (BIRF)</div>
+        </div>
+
+        <!-- Pregunta 10 -->
+        <div class="question-block">
+            <h2>Pregunta 10: ¿Cuál es la principal diferencia financiera entre el BIRF (IBRD) y la AIF (IDA) según las diapositivas?</h2>
+            <div class="options">
+                <label><input type="radio" name="q10" value="a"> a) El BIRF es rentable y muy solvente, mientras que la AIF opera necesariamente con pérdidas.</label>
+                <label><input type="radio" name="q10" value="b"> b) El BIRF se financia con donaciones y la AIF con la emisión de bonos.</label>
+                <label><input type="radio" name="q10" value="c"> c) El BIRF es para el sector privado y la AIF para gobiernos.</label>
+                <label><input type="radio" name="q10" value="d"> d) El BIRF da préstamos a corto plazo y la AIF a largo plazo.</label>
+            </div>
+            <input type="checkbox" id="q10-toggle" class="toggle-input">
+            <label for="q10-toggle" class="toggle-label">Mostrar / Ocultar Respuesta</label>
+            <div class="answer">Respuesta: a) El BIRF es rentable y muy solvente, mientras que la AIF opera necesariamente con pérdidas.</div>
+        </div>
+
+    </div>
+    <!-- No se necesita <script> -->
+</body>
+</html>
